@@ -1,0 +1,126 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Sanjida ❤️</title>
+
+<style>
+body{
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fbc2eb);
+    color:white;
+    text-align:center;
+    overflow-x:hidden;
+}
+
+.page{
+    min-height:100vh;
+    display:none;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    padding:20px;
+}
+
+.active{
+    display:flex;
+}
+
+.card{
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(10px);
+    padding:30px;
+    border-radius:20px;
+    max-width:700px;
+}
+
+h1{
+    font-size:3rem;
+}
+
+button{
+    padding:12px 25px;
+    border:none;
+    border-radius:25px;
+    background:white;
+    color:#ff4d88;
+    font-weight:bold;
+    cursor:pointer;
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="page active" id="page1">
+<div class="card">
+<h1>Sanjida ❤️</h1>
+
+<h2>✨ Three Compliments ✨</h2>
+
+<p>🌹 Your smile can make an ordinary day feel special.</p>
+<p>🌹 Your beauty is effortless and impossible to ignore.</p>
+<p>🌹 You have a charm that stays in people's minds long after they leave.</p>
+
+<button onclick="nextPage(2)">Next ➜</button>
+</div>
+</div>
+
+<div class="page" id="page2">
+<div class="card">
+
+<h2>For The Pretty Girl Named Sanjida 💖</h2>
+
+<p>
+Some people are beautiful because of their looks,
+but you are beautiful because of the way you carry yourself.
+Your presence has a calm elegance that naturally catches attention.
+</p>
+
+<p>
+Every time I see you, I notice something new to admire.
+Whether it's your smile, your eyes, or your confidence,
+you have a way of making the world around you brighter.
+</p>
+
+<p>
+The most attractive thing about you isn't just your appearance,
+it's the warmth and kindness that make your beauty feel genuine.
+That's what makes you unforgettable.
+</p>
+
+<button onclick="nextPage(3)">Next ➜</button>
+</div>
+</div>
+
+<div class="page" id="page3">
+<div class="card">
+
+<h1>❤️ Final Message ❤️</h1>
+
+<h2>
+"Sanjida, among all the beautiful things this world has to offer,
+your presence is the one that leaves the strongest impression."
+</h2>
+
+<p>✨ Forever effortlessly beautiful. ✨</p>
+
+</div>
+</div>
+
+<script>
+function nextPage(page){
+    document.querySelectorAll('.page').forEach(p=>{
+        p.classList.remove('active');
+    });
+    document.getElementById('page'+page).classList.add('active');
+}
+</script>
+
+</body>
+</html>
+```
